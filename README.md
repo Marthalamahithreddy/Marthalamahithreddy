@@ -4,21 +4,29 @@ Software Engineer focused on **backend systems, full-stack development, and AI-p
 
 I build production-oriented software using **Python, FastAPI, Next.js, PostgreSQL, Redis, Docker, and AWS**, with experience developing REST APIs, asynchronous workflows, data-intensive applications, and LLM/ML systems.
 
-Currently exploring **backend architecture, developer tools, intelligent applications, and scalable software systems**.
+Currently exploring **backend architecture, financial technology, intelligent applications, and scalable software systems**.
 
 ## 🚀 Featured Work
 
-### 🔎 Talent Pool Search
-**FastAPI · Next.js · PostgreSQL · AWS S3 · Groq LLM · Docker**
+### 📈 Monarch Market Intelligence (MMI)
+**Python · Financial Analytics · SEC Filings · Portfolio Intelligence · Local-First Architecture**
 
-AI-powered resume intelligence platform with document processing, search, asynchronous pipelines, duplicate detection, retry handling, and LLM-assisted analysis.
+A free, private stock research and portfolio intelligence application that runs entirely on your own computer.
+
+- Portfolio tracking, performance analysis, and financial goal projections.
+- Company research and business model analysis.
+- SEC filing analysis to identify what changed in company reports.
+- Historical portfolio performance and S&P 500 benchmark comparisons.
+- Local-first architecture designed to keep portfolio data private.
+
+[**Explore Repository →**](https://github.com/Marthalamahithreddy/monarch-market-intelligence)
 
 ### 🗳️ ElectIQ
 **Flask · Python · Kotlin · MySQL · AWS RDS · Android**
 
 Full-stack field management platform featuring REST APIs, role-based workflows, configurable backend services, and an offline-first Android application with background synchronization.
 
-### 📈 QuantForge
+### ⚙️ QuantForge
 **FastAPI · Next.js · PostgreSQL · Redis · Docker**
 
 Financial analytics and valuation platform built around production-grade backend architecture, financial data ingestion, point-in-time analysis, and reproducible analytics.
@@ -38,6 +46,15 @@ Developed a chunk-based Transformer architecture for long-document classificatio
 Published in an **IEEE conference**.
 
 Evaluated machine-learning and deep-learning approaches for computationally efficient hate-speech classification, with the GRU model achieving **79.2% accuracy**.
+
+---
+
+# 💼 Professional Experience
+
+### Mouri Tech — Tech Consultant
+**Python · FastAPI · React · Enterprise Software**
+
+Working on enterprise software development, backend APIs, full-stack applications, and data-driven platforms.
 
 ---
 
@@ -102,9 +119,16 @@ Evaluated machine-learning and deep-learning approaches for computationally effi
 
 ---
 
+## 🏆 GitHub Achievements
+
+[![Pair Extraordinaire](https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png)](https://github.com/Marthalamahithreddy?achievement=pair-extraordinaire&tab=achievements)
+[![YOLO](https://github.githubassets.com/assets/yolo-default-be0bbff04951.png)](https://github.com/Marthalamahithreddy?achievement=yolo&tab=achievements)
+
+---
+
 ## 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahithreddy)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mahithreddy05@gmail.com)
 
-[![](https://komarev.com/ghpvc/?username=Marthalamahithreddy&style=flat-square)](https://github.com/Marthalamahithreddy)
+[![](https://komarev.com/ghpvc/?username=Marthalamahithreddy&style=flat-square)](https://github.com/Marthalamahithahithreddy)
