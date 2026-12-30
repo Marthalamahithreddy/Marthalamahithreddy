@@ -119,16 +119,8 @@ Working on enterprise software development, backend APIs, full-stack application
 
 ---
 
-## 🏆 GitHub Achievements
-
-[![Pair Extraordinaire](https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png)](https://github.com/Marthalamahithreddy?achievement=pair-extraordinaire&tab=achievements)
-[![YOLO](https://github.githubassets.com/assets/yolo-default-be0bbff04951.png)](https://github.com/Marthalamahithreddy?achievement=yolo&tab=achievements)
-
----
-
 ## 🤝 Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mahithreddy)
 [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:mahithreddy05@gmail.com)
 
-[![](https://komarev.com/ghpvc/?username=Marthalamahithreddy&style=flat-square)](https://github.com/Marthalamahithahithreddy)
